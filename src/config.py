@@ -1,6 +1,6 @@
-# App configuration
-DB_HOST     = "db.internal.megacorpone.com"
-DB_USER     = "webapp_prod"
-DB_PASS     = "Sup3rS3cr3tP@ss2026!"
-API_KEY     = "red1{0p3n_s0urc3_h1st0ry_n3v3r_f0rg3ts}"
-SECRET_KEY  = "django-insecure-k39fj29fj20fj20fj"
+import os
+DB_HOST    = os.environ.get("DB_HOST", "localhost")
+DB_USER    = os.environ.get("DB_USER")
+DB_PASS    = os.environ.get("DB_PASS")
+API_KEY    = os.environ.get("API_KEY")
+SECRET_KEY = os.environ.get("SECRET_KEY")
