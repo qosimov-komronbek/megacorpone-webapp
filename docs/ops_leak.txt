@@ -1,0 +1,3 @@
+Ops Note (public leak for training)
+If GitHub code search finds this, security review failed.
+Training Flag: red1{g1thub_c0d3_s34rch_0s1nt}
